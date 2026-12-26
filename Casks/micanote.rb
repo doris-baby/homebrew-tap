@@ -1,9 +1,9 @@
 cask "micanote" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.1.1"
-  sha256 arm:   "6b2383a28e8757165a4211136ca09f2c9c9f890311fc820a88e97141ac88c80a",
-         intel: "2a0654f7b6174258d44d4104e05ee056d1e0d2fd9330c1d057a627194cd14c37"
+  version "0.1.2"
+  sha256 arm:   "917e0f4956bb991a8a71c286feae712f766c34d53630d863ab53e5bf92afd446",
+         intel: "74c9263d8ec8989b698462dccb7ae5cbdbe47122c9849507d7a70b3a7fa698fa"
 
   url "https://github.com/doris-baby/mica-note/releases/download/v#{version}/MicaNote_#{version}_#{arch}.dmg",
       verified: "github.com/doris-baby/mica-note/"
